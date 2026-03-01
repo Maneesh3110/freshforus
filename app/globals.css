@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --green: #1e5c2e;
+  --green-mid: #2d7a3d;
+  --green-light: #e8f5eb;
+  --gold: #b07d2a;
+  --gold-light: #fdf6e3;
+  --orange: #c4622d;
+  --orange-light: #fdf0ea;
+  --gray-dark: #3a3a3a;
+  --gray-mid: #666666;
+  --gray-light: #f4f4f4;
+  --divider: #c8e6c9;
+}
+
+@theme inline {
+  --color-brand-green: var(--green);
+  --color-brand-green-mid: var(--green-mid);
+  --color-brand-green-light: var(--green-light);
+  --color-brand-gold: var(--gold);
+  --color-brand-gold-light: var(--gold-light);
+  --color-brand-orange: var(--orange);
+  --color-brand-orange-light: var(--orange-light);
+  --color-brand-gray-dark: var(--gray-dark);
+  --color-brand-gray-mid: var(--gray-mid);
+  --color-brand-gray-light: var(--gray-light);
+  --color-brand-divider: var(--divider);
+
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-sans: "Calibri", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--gray-dark);
+  background: #ffffff;
+}
+
+::selection {
+  background: var(--green-light);
+  color: var(--green);
+}
